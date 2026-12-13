@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 📅 ⏱️ 🧰 🥒 🦔 Human Resources Workload Scheduler
+## 🌿 Human Resources Workload Scheduler
 
-**About:** Rust scheduler for hiring, training, leave coverage and staffing capacity.
+**About 🧭:** Rust scheduler for hiring, training, leave 📅 coverage and staffing capacity. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-human-resources-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-human-resources-workload-scheduler/)
+⏱️ **Website:** [https://simoouahbighalinoa.github.io/eco-human-resources-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-human-resources-workload-scheduler/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥒
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦔 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
