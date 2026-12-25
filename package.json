@@ -1,5 +1,5 @@
 {
-  "name": "eco-human-resources-workload-scheduler",
+  "name": "@eco/human-resources-workload-scheduler",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
